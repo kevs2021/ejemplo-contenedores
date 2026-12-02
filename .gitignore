@@ -1,0 +1,13 @@
+# Credenciales locales
+.env
+.env.*
+!.env.example
+
+# Datos persistentes locales de las bases de datos
+postgres_data/
+postgres_data_replica2/
+
+# Archivos de respaldo locales
+*.sql
+*.dump
+*.backup
