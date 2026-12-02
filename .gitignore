@@ -1,7 +1,6 @@
-# Credenciales locales
+# Variables locales, si se agrega un archivo .env
 .env
 .env.*
-!.env.example
 
 # Datos persistentes locales de las bases de datos
 postgres_data/
